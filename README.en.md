@@ -141,4 +141,4 @@ MINDLINGS_DIAG=1 MINDLINGS_SEED=1 MINDLINGS_INSTINCT=0 MINDLINGS_TS=8 godot --he
 | [Agent&nbsp;instructions](CLAUDE.md) | Working rules Claude Code reads every session (engine version · library · pitch are as first written; in Korean) |
 | [Evolution&nbsp;Garden](https://github.com/MoriochoRadio/evolution-garden) | Another repository on the same theme, built as a single HTML file for the browser |
 
-<sub>Personal project · no license specified · no image or sound files, the screen is drawn in code · engine: [Godot](https://godotengine.org) (MIT)</sub>
+<sub>Personal project · code under the [MIT License](LICENSE) · no image or sound files, the screen is drawn in code · engine: [Godot](https://godotengine.org) (MIT)</sub>

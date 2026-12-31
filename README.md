@@ -141,4 +141,4 @@ MINDLINGS_DIAG=1 MINDLINGS_SEED=1 MINDLINGS_INSTINCT=0 MINDLINGS_TS=8 godot --he
 | [에이전트&nbsp;지침](CLAUDE.md) | Claude Code가 세션마다 읽는 작업 규칙 (엔진 버전 · 라이브러리 · 소개 문구는 초기에 적은 그대로) |
 | [진화의&nbsp;정원](https://github.com/MoriochoRadio/evolution-garden) | 같은 주제를 브라우저 단일 HTML로 만든 다른 저장소 |
 
-<sub>개인 프로젝트 · 라이선스 미지정 · 이미지 · 소리 파일 없이 화면을 코드로 그림 · 엔진 [Godot](https://godotengine.org) (MIT)</sub>
+<sub>개인 프로젝트 · 코드 [MIT License](LICENSE) · 이미지 · 소리 파일 없이 화면을 코드로 그림 · 엔진 [Godot](https://godotengine.org) (MIT)</sub>
